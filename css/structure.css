@@ -1,0 +1,86 @@
+.entete {
+    height: 100px;
+    background-color: lightblue;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search {
+    width: 700px;
+    font-style: italic;
+    font-size: 28px;
+    border-radius: 16px;
+    background-color: lightgray;
+    border: dashed 2px grey;
+    padding: 8px;
+}
+
+.footer {
+    height: 160px;
+    background-color: darkblue;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.article
+{
+    height : 180px;
+    border : 1px solid darkorchid;
+    border-radius: 10px;
+    margin : 30px;
+    box-shadow: 10px 15px 10px darkslategray;
+    padding : 10px;
+    display : flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.artchild1
+{
+    width : 200px;
+    display : flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.artchild2
+{
+    flex-grow: 4;
+    padding : 16px;
+    display : flex;
+    flex-direction: column;
+    justify-content: left;
+    font-size: 16px;
+}
+
+.artchild3
+{
+    width : 150px;
+
+    display : flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+.stepan
+{
+    background-color: white;
+    border : dashed 1px blue;
+    border-radius: 3px;
+    width : 500px;
+    height : 100px;
+    margin : auto;
+    margin-top : 10px;
+    display : flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+
+
+}
